@@ -1,0 +1,89 @@
+:root {
+    --bg-main: rgba(0, 0, 0,0.8);
+    --bg-header: linear-gradient(135deg, #0b0b0b, #1a1505);
+    
+    --accent-color: #facc15;
+    --hover-color: #f1c40f;
+
+    --text-color: #ededed;
+
+    --h1: clamp(2rem, 5vw, 4rem);
+    --h2: clamp(1.7rem, 4vw, 3rem);
+    --h3: clamp(1.2rem, 3vw, 1.8rem);
+    --p: clamp(0.95rem, 2vw, 1.05rem);
+    --a: clamp(0.95rem, 2vw, 1rem);
+    --button: clamp(0.95rem, 2vw, 1rem);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: arial;
+    text-transform: capitalize;
+    text-decoration: none;
+}
+
+body {
+    background: var(--bg-main); 
+   
+}
+
+.hero {
+    color: var(--accent-color);
+    background: var(--bg-header);
+    padding: 80px 20px;
+    border-radius: 0 0 5px 5px;
+    margin-bottom: 30px;
+}
+
+
+.hero-con {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+.hero-con h1 {
+    font-size: var(--h1);
+    margin-bottom: 10px;
+}
+
+.hero-con p {
+    color: var(--text-color);
+    font-size: var(--p);
+}
+
+.btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.container {
+    width: 100%;
+    max-width: 150px;
+    height: 40px;
+    background: rgba(0, 0, 0, 0.3);
+    margin: 5px 0;
+    border: 1px solid var(--accent-color);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+a {
+    color: #ffffff;
+    font-size: var(--a);
+    transition: all 0.2s ease-in-out;
+}
+
+.container:hover {
+    background: var(--hover-color);
+}
+
